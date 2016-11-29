@@ -6,4 +6,4 @@
 
 잘해보고 싶었습니다.
 
-[프로젝트 presentation](https://github.com/Unoong/DoorLockCode/blob/master/presentation.pdf)
+[내용보러가기(click)](https://github.com/Unoong/DoorLockCode/blob/master/presentation.pdf)
